@@ -1,0 +1,28 @@
+arm ac3 stream|codec_name=ac3|sample_rate=48000|channels=6|channel_layout=5.1(side)|bit_rate=448000 frames=562
+  FL: active RMS 1036.0, max other RMS 0.00
+  FR: active RMS 1133.5, max other RMS 0.00
+  C: active RMS 1139.6, max other RMS 0.00
+  LFE: active RMS 2226.3, max other RMS 0.00
+  SL: active RMS 1142.2, max other RMS 0.00
+  SR: active RMS 1333.0, max other RMS 0.00
+arm spdif stream|codec_name=ac3|sample_rate=48000|channels=6|channel_layout=5.1(side)|bit_rate=448000 frames=562
+  FL: active RMS 1036.0, max other RMS 0.00
+  FR: active RMS 1133.5, max other RMS 0.00
+  C: active RMS 1139.6, max other RMS 0.00
+  LFE: active RMS 2226.3, max other RMS 0.00
+  SL: active RMS 1142.2, max other RMS 0.00
+  SR: active RMS 1333.0, max other RMS 0.00
+aarch64 ac3 stream|codec_name=ac3|sample_rate=48000|channels=6|channel_layout=5.1(side)|bit_rate=448000 frames=562
+  FL: active RMS 1036.0, max other RMS 0.00
+  FR: active RMS 1133.5, max other RMS 0.00
+  C: active RMS 1139.6, max other RMS 0.00
+  LFE: active RMS 2226.3, max other RMS 0.00
+  SL: active RMS 1142.2, max other RMS 0.00
+  SR: active RMS 1333.0, max other RMS 0.00
+aarch64 spdif stream|codec_name=ac3|sample_rate=48000|channels=6|channel_layout=5.1(side)|bit_rate=448000 frames=562
+  FL: active RMS 1036.0, max other RMS 0.00
+  FR: active RMS 1133.5, max other RMS 0.00
+  C: active RMS 1139.6, max other RMS 0.00
+  LFE: active RMS 2226.3, max other RMS 0.00
+  SL: active RMS 1142.2, max other RMS 0.00
+  SR: active RMS 1333.0, max other RMS 0.00

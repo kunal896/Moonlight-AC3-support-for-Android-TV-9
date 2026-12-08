@@ -1,0 +1,12 @@
+raw Front left active RMS 1036.0 max other 0.0
+raw Front right active RMS 1133.5 max other 0.0
+raw Center active RMS 1139.6 max other 0.0
+raw Subwoofer active RMS 2226.3 max other 0.0
+raw Surround left active RMS 1142.2 max other 0.0
+raw Surround right active RMS 1333.0 max other 0.0
+IEC Front left active RMS 1036.0 max other 0.0
+IEC Front right active RMS 1133.5 max other 0.0
+IEC Center active RMS 1139.6 max other 0.0
+IEC Subwoofer active RMS 2226.3 max other 0.0
+IEC Surround left active RMS 1142.2 max other 0.0
+IEC Surround right active RMS 1333.0 max other 0.0
