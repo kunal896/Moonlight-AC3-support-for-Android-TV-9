@@ -1,6 +1,6 @@
 # Moonlight AC3 for Android TV
 
-A Moonlight Android 12.2 fork that encodes decoded 5.1 audio to Dolby Digital on the client. It supports raw AC-3 and IEC 61937 over compatible Android audio outputs. It was built for the Android 9 Xiaomi Mi Box and Sony HT-RT40 over optical. Physical routing on that specific firmware remains to be verified.
+A Moonlight Android 12.2 fork that encodes decoded 5.1 audio to Dolby Digital on the client. It supports raw AC-3 and IEC 61937 over compatible Android audio outputs. It was built for the Android 9 Xiaomi Mi Box.
 
 In Audio Settings, choose **Dolby Digital 5.1 (raw AC-3)** or **Dolby Digital 5.1 (IEC 61937)**. A stock Sunshine host can supply the six-channel Opus stream. Use a 5.1-capable capture endpoint on Windows.
 
